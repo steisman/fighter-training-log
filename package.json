@@ -1,0 +1,8 @@
+{
+  "name": "fighter-training-log",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check app.js"
+  }
+}
